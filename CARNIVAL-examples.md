@@ -8,7 +8,7 @@ In the CARNIVAL package, 3 built-in examples are available as the test cases as 
 
 ## Ex1 - Toy Model
 
-[[/images/Ex1_ToyModel_Rep2.png]]
+[[/images/ToyModel.png]]
 
 The first example is a small toy model of 6 nodes and 6 interactions. There are two input nodes (P1 and P2) and two measured nodes (G1 and G2) with two intermediate nodes in the PKN (TF1 and TF2).
 
