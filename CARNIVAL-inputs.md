@@ -1,4 +1,12 @@
-CARNIVAL requires at least two of input files which contains the information on 1) Prior Knowledge Network [PKN] i.e. "netFile" and 2) Measurement data i.e. "MeasFile". Optionally, users can also provide additional information on 1) List for target(s) of perturbation i.e. "inputFile" and 2) (Pathway) Scoring data i.e. "weightFile". Details information of each input files as provided as follows:
+CARNIVAL requires at least two of input files which contains the information on 
+1) Prior Knowledge Network [PKN] i.e. "netFile" and 
+2) Measurement data i.e. "MeasFile". 
+
+Optionally, users can also provide additional information on 
+1) List for target(s) of perturbation i.e. "inputFile" and 
+2) (Pathway) Scoring data i.e. "weightFile". 
+
+Details information of each input files as provided as follows:
 
 ***
 
