@@ -1,20 +1,20 @@
-CARNIVAL requires at least two of input files which contains the information on 
-1) Prior Knowledge Network [PKN] i.e. "netFile" and 
-2) Measurement data i.e. "MeasFile". 
+CARNIVAL requires at least two of input files which contains the information on: 
+1) Prior Knowledge Network [PKN] i.e. "netFile"
+2) Measurement data i.e. "MeasFile"
 
-Optionally, users can also provide additional information on 
-1) List for target(s) of perturbation i.e. "inputFile" and 
+Optionally, users can also provide additional information on: 
+1) List for target(s) of perturbation i.e. "inputFile"
 2) (Pathway) Scoring data i.e. "weightFile". 
 
 Details information of each input files as provided as follows:
 
 ***
 
-## netFile (PKN) [in simple interaction file (SIF) format]
+## netFile [required]
 
 This file should contain 3 columns with a header line e.g. "source","Interaction","target". Each line below the header line refers to each interaction in the prior knowledge network. In the middle column, 1 refers to activatory interaction while -1 refers to inhibitory interactions. Note that all entries in each row are separated by tabs.
 
-## measFile 
+## measFile [required]
 
 This file should contain 2 rows. The first row contains the name of all measured node(s) while the second row contains the value of the measurements. The measurement values can be either continuous or integer/discretised values, depends on how detailed measurement values should be taken into account in the CARNIVAL pipeline. The sign of the measurement value determines whether the respective measurements are up- or down-regulated. Note that all entries in each row are separated by tabs.
 
