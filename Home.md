@@ -1,4 +1,6 @@
-Welcome to the CARNIVAL wiki!
+# Welcome to the CARNIVAL Wiki-Page!
+
+[[/images/CARNIVAL_logo.png]]
 
 Here is the space where you could learn more about CARNIVAL and to find solutions for the reported issues.
 
