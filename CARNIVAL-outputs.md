@@ -6,11 +6,15 @@ The aggregation of the results from multiple solutions (as well as from a single
 
 ## weightedModel_(i).txt
 
+[[/images/weightedModel_Ex.png]]
+
 The file contains 4 columns: "Node1", "Sign", "Node2", and "Weight", and each line contains each interaction which is present in at least one of the pool of network solution(s). "Node1" refers to the source node of the interaction. "Node2" refers to the target node of the interaction. "Sign" refers to the type of interactions where 1 is activation and -1 is inhibition. "Weight" represents the percentage of respective interaction in the pool of network solution(s). 
 
 Note that the interactions with lower weights could be pruned out to obtain a consensus network. Nevertheless, the interactions with low weights generally represent alternative solutions which could have additional values for alternative pathways analyses.
 
 ## nodesAttributes_(i).txt
+
+[[/images/nodesAttributes_Ex.png]]
 
 This file contains 6 columns: "Node", "ZeroAct", "UpAct", "DownAct", AvgAct", and "nodesP". "Node" refers to the node's name. "ZeroAct" refers to the percentage of node to have zero activity (i.e. not included in the network solution). "UpAct" refers to the percentage of node to have positive [1] activity. "DownAct" refers to the percentage of node to have negative [-1] activity. "AvgAct" refers to differences between "UpAct" and "DownAct" (i.e. AvgAct = UpAct - DownAct). "nodeP" contains the Tag for different types of node: 'P' refers to measured node while 'D' refers to the perturbator e.g. Drug. All nodes in the PKN are represented in this file.
 
@@ -20,15 +24,21 @@ Note that the "AvgAct" value in this file could represent the mean activity of t
 
 ## interactions_(i)_ model(j).tsv
 
+[[/images/interactions_model_Ex.png]]
+
 The file contains 3 columns: "Node1", "Sign", and "Node2", and each line contains each interaction which is present in the individual network solution. "Node1" refers to the source node of the interaction. "Node2" refers to the target node of the interaction. "Sign" refers to the type of interactions where 1 is activation and -1 is inhibition.
 
 ## nodesActivity_(i)_ model(j).txt
+
+[[/images/nodesActivity_model_Ex.png]]
 
 This file contains 2 columns: "Nodes" and "Activity". "Nodes" refers to the node name and "Activity" refers to the predicted state of the individual solution network.
 
 *** 
 
 ## ActivityNetwork_model_Nr0_GeneSymbol.dot
+
+[[/images/DOT_Ex.png]]
 
 To quickly obtain an overview of network solution(s), the network description of the combined solution networks are coded in the DOT file format which can readily be visualised on DOT graphic reader e.g. GraphViz. The description of the nodes and edges in the DOT figures are as follows:
 
