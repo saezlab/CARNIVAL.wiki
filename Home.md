@@ -1,4 +1,4 @@
-# Welcome to the CARNIVAL Wiki!
+# Welcome to the CARNIVAL Wiki-Page!
 
 [[/images/CARNIVAL_logo.png]]
 
