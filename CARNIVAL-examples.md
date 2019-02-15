@@ -22,7 +22,7 @@ In this case study, both input nodes are set to 1 (P1=P2=1) and both measurement
 
 The second example is one of the benchmark case using the SBVimprover dataset with EGF as the perturbator (input). We used the network from Omnipath as PKN and top 50 transcription factors (TFs) from DoRothEA together with pathway scores from PROGENy were also included as the inputs.
 
-In this case study, the input i.e. EGF is set to 1 (as the positive regulator) linking the signalling pathway downstream towards the TFs which are changed according to the perturbation. An example of the resulting network shows that the standard ERK-MAPK signalling was not identified in this particular solution but alternative pathways towards cell cycle regulation e.g. MAX and CDKs as well as TGF-beta signalling (SMADs) were captured. This example highlights that there are many alternative paths that could link input(s) to measurements e.g. via crosstalks and CARNIVAL pipeline is capable of capturing such phenomenon.
+In this case study, the input i.e. EGF is set to 1 (as the positive regulator) linking the signalling pathway downstream towards the TFs which are changed according to the perturbation. An example of the resulting network shows that the standard ERK-MAPK signalling was not identified in this particular solution but alternative pathways towards cell cycle regulation e.g. MAX and E2Fs via CDKs as well as TGF-beta signalling (SMADs) were captured. This example highlights that there are many alternative paths that could link input(s) to measurements e.g. via crosstalks and CARNIVAL pipeline is capable of capturing such phenomenon.
 
 ***
 
