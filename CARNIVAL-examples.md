@@ -28,4 +28,8 @@ In this case study, the input i.e. EGF is set to 1 (as the positive regulator) l
 
 ## Ex3 - TG-GATEs-APAP
 
---- To be updated with the most recent example ---
+[[/images/Ex3_TGG_APAP.png]]
+
+The third example is an example of application study on the toxicity effects of drug (here Paracetamol/APAP) on cellular signalling process. As the toxic-related targets of drug remains unknown (in contrast to the therapeutic effect of drugs which acts on prostaglandin receptors PTGS1/2), the Inverse CARNIVAL pipeline is selected to perform the contextualisation of the network.
+
+In this case study, the input was not provided so downstream transcription factors which are altered from the effect of drug perturbation are connected to potential nodes upstream that could regulate the signalling pathways in between. The node 'Perturbation' was introduced just to connect all possible outermost nodes in the network in order to ensure that the node penalty will also be applied to these nodes and the node 'Perturbation' should be excluded from the analysis. Note that once there are both positive and negative edges coming to a single node in the combined solution, it means that the respective interaction could either take a positive or negative path in each individual solution depended on the state of the source node. The colors of the node represent the majority of signal though.
