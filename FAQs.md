@@ -20,6 +20,7 @@ There are multiple causes which might lead to no resulting network. Several sugg
 - Optimisation time is too short (default timelimit=600 [10 minutes]: to increase)
 - The node penalty (beta) is too high (default betaWeight=0.2: to decrease)
 - There is no path linking between measurements and inputs (to check and revise PKN)
+- A full file path was assigned as the result folder name in the runCARNIVAL function (Result_dir: to change into relative path e.g. "output/Results_CARNIVAL"), see [Issue #10](https://github.com/saezlab/CARNIVAL/issues/10)
 
 ***
 
