@@ -8,9 +8,10 @@ After providing the input files to the CARNIVAL pipeline, the network descriptio
 - Slash '/' and backslash '\'
 - Colon ':'
 - Comma ','
+- Bracket '[]' and curly bracket '{}'
 - **Empty space " "**
 
-The safest symbol to replace these prohibited symbols is either an underscore "_" or a semi-colon ";". Please note that some gene symbols e.g. "HLA-DQB1-AS1: HLA-DQB1 antisense RNA 1" contains the negative/hyphen symbol. Therefore, please consider revising the network input file (PKN) with gene symbols before proceeding.
+The safest symbol to replace these prohibited symbols is either an underscore '_' or a semi-colon ';'. Please note that some gene symbols e.g. "HLA-DQB1-AS1: HLA-DQB1 antisense RNA 1" contains the negative/hyphen symbol. Therefore, please consider revising the network input file (PKN) with gene symbols before proceeding.
 
 ***
 
